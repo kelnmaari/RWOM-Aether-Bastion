@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_SluiceGate.label>эфирный шлюз</TM_AB_SluiceGate.label>
+  <TM_AB_SluiceGate.description>Управляемый каменный клапан с латунными створками. В открытом состоянии пропускает эфир и миазму (82%), в закрытом герметично перекрывает клетку (0%).</TM_AB_SluiceGate.description>
+  <TM_AB_BarrierPylon.label>барьерный пилон</TM_AB_BarrierPylon.label>
+  <TM_AB_BarrierPylon.description>Выравнивает плотность эфира и очищает вредные примеси в радиусе 5.9 клеток. В режиме карантина расходует сырой магицит, создавая антимагический вакуум.</TM_AB_BarrierPylon.description>
+  <TM_AB_TrapNecroticMine.label>некротическая мина</TM_AB_TrapNecroticMine.label>
+  <TM_AB_TrapNecroticMine.description>Нажимная мина с некротической миазмой. Охлаждает живых рейдеров и лечит союзных шаблеров и нежить.</TM_AB_TrapNecroticMine.description>
+  <TM_AB_TrapWildDischarger.label>разрядник дикого эфира</TM_AB_TrapWildDischarger.label>
+  <TM_AB_TrapWildDischarger.description>Нестабильная латунная катушка. Поражает врагов ЭМИ-импульсом и вызывает перегрузку эфира.</TM_AB_TrapWildDischarger.description>
+  <TM_AB_TrapVacuumCutter.label>вакуумный отсекатель</TM_AB_TrapVacuumCutter.label>
+  <TM_AB_TrapVacuumCutter.description>Антимагическая ловушка, схлопывающая локальный эфир: глушит враждебных магов и даёт ясность обычным бойцам.</TM_AB_TrapVacuumCutter.description>
+</LanguageData>

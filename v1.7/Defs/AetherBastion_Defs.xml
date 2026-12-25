@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AB_SluiceGate</defName>
+    <label>aether sluice gate</label>
+    <description>A manually toggled stone-and-brass valve built into a wall line. Open to let Aether and miasma flow through (82% permeability); close to hermetically seal the cell (0%). Integrates directly with Aether Flow topology.</description>
+    <thingClass>TorannMagic.AetherBastion.Building_AetherSluiceGate</thingClass>
+    <graphicData>
+      <texPath>Buildings/AetherBastion/AetherSluiceGate</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.05,1.05)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <blockWind>true</blockWind>
+    <fillPercent>1.0</fillPercent>
+    <holdsRoof>true</holdsRoof>
+    <canOverlapZones>false</canOverlapZones>
+    <statBases>
+      <MaxHitPoints>320</MaxHitPoints>
+      <WorkToBuild>950</WorkToBuild>
+      <Flammability>0.1</Flammability>
+    </statBases>
+    <costList>
+      <Steel>35</Steel>
+      <RawMagicyte>15</RawMagicyte>
+    </costList>
+    <designationCategory>TM_RWoM</designationCategory>
+    <building>
+      <isWall>true</isWall>
+      <ai_chillDestination>false</ai_chillDestination>
+    </building>
+    <modExtensions>
+      <li Class="TorannMagic.AetherFlow.AetherPermeabilityExtension">
+        <isEmbrasure>true</isEmbrasure>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AB_BarrierPylon</defName>
+    <label>aether barrier pylon</label>
+    <description>A protective arcane pylon that gently stabilizes local Aether density and scrubs harmful impurities in a 5.9-cell radius. Toggle Quarantine mode to consume stored Raw Magicyte and drain the zone into an anti-magic vacuum that silences hostile mages and grants Antimagic Clarity to ordinary defenders.</description>
+    <thingClass>TorannMagic.AetherBastion.Building_AetherBarrierPylon</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Buildings/AetherBastion/AetherBarrierPylon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.15,1.15)</drawSize>
+      <shadowData>
+        <volume>(0.6,0.5,0.6)</volume>
+      </shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <statBases>
+      <MaxHitPoints>240</MaxHitPoints>
+      <WorkToBuild>2200</WorkToBuild>
+      <Flammability>0.15</Flammability>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+      <RawMagicyte>40</RawMagicyte>
+      <TM_ManaCrystal_Pure>2</TM_ManaCrystal_Pure>
+    </costList>
+    <designationCategory>TM_RWoM</designationCategory>
+    <specialDisplayRadius>5.9</specialDisplayRadius>
+    <comps>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>0</fuelConsumptionRate>
+        <fuelCapacity>20</fuelCapacity>
+        <fuelFilter>
+          <thingDefs>
+            <li>RawMagicyte</li>
+          </thingDefs>
+        </fuelFilter>
+        <initialFuelPercent>1.0</initialFuelPercent>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef Name="TM_AB_TrapBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>TorannMagic.AetherBastion.Building_AetherTrap</thingClass>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <passability>Standable</passability>
+    <useHitPoints>true</useHitPoints>
+    <canOverlapZones>false</canOverlapZones>
+    <designationCategory>TM_RWoM</designationCategory>
+    <building>
+      <isTrap>true</isTrap>
+      <trapDestroyOnSpring>true</trapDestroyOnSpring>
+      <trapDamageCategory>Sharp</trapDamageCategory>
+      <expandHomeArea>false</expandHomeArea>
+      <ai_chillDestination>false</ai_chillDestination>
+    </building>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <WorkToBuild>700</WorkToBuild>
+      <Flammability>0.2</Flammability>
+      <TrapSpringChance>1.0</TrapSpringChance>
+    </statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AB_TrapBase">
+    <defName>TM_AB_TrapNecroticMine</defName>
+    <label>necrotic miasma mine</label>
+    <description>A pressure-triggered canister of condensed Necrotic Miasma. Chills living raiders inside its blast radius while mending friendly shamblers and undead.</description>
+    <graphicData>
+      <texPath>Buildings/AetherBastion/TrapNecroticMine</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.95,0.95)</drawSize>
+    </graphicData>
+    <costList>
+      <Steel>20</Steel>
+      <TM_ManaCrystal_Necrotic>1</TM_ManaCrystal_Necrotic>
+    </costList>
+    <comps>
+      <li Class="TorannMagic.AetherBastion.CompProperties_BastionTrap">
+        <kind>NecroticMine</kind>
+        <radius>2.6</radius>
+        <impurityAmount>0.85</impurityAmount>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AB_TrapBase">
+    <defName>TM_AB_TrapWildDischarger</defName>
+    <label>wild aether discharger</label>
+    <description>A volatile brass coil primed with Wild Surge energy. Triggers an EMP blast and Aether Overload wave on hostile intruders.</description>
+    <graphicData>
+      <texPath>Buildings/AetherBastion/TrapWildDischarger</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.95,0.95)</drawSize>
+    </graphicData>
+    <costList>
+      <Steel>25</Steel>
+      <TM_ManaCrystal_Wild>1</TM_ManaCrystal_Wild>
+    </costList>
+    <comps>
+      <li Class="TorannMagic.AetherBastion.CompProperties_BastionTrap">
+        <kind>WildDischarger</kind>
+        <radius>2.6</radius>
+        <impurityAmount>0.90</impurityAmount>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AB_TrapBase">
+    <defName>TM_AB_TrapVacuumCutter</defName>
+    <label>vacuum cutter trap</label>
+    <description>An antimagic snare that collapses local Aether density into a brief silence pocket, muting hostile casters and granting Antimagic Clarity to nearby ordinary defenders.</description>
+    <graphicData>
+      <texPath>Buildings/AetherBastion/TrapVacuumCutter</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.95,0.95)</drawSize>
+    </graphicData>
+    <costList>
+      <Steel>25</Steel>
+      <TM_ManaCrystal_Void>1</TM_ManaCrystal_Void>
+    </costList>
+    <comps>
+      <li Class="TorannMagic.AetherBastion.CompProperties_BastionTrap">
+        <kind>VacuumCutter</kind>
+        <radius>3.4</radius>
+        <impurityAmount>0.0</impurityAmount>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

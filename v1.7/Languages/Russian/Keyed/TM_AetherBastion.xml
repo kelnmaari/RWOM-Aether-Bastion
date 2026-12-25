@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_SluiceToggleLabel>Шлюз открыт</TM_AB_SluiceToggleLabel>
+  <TM_AB_SluiceToggleDesc>Переключает эфирный клапан между режимом «Открыт» (82% потока) и «Герметично закрыт» (0%).</TM_AB_SluiceToggleDesc>
+  <TM_AB_SluiceOpen>Поток эфира: ОТКРЫТ (82%)</TM_AB_SluiceOpen>
+  <TM_AB_SluiceClosed>Поток эфира: ЗАКРЫТ (0%)</TM_AB_SluiceClosed>
+  <TM_AB_PylonQuarantineLabel>Режим карантина</TM_AB_PylonQuarantineLabel>
+  <TM_AB_PylonQuarantineDesc>Тратит запас сырого магицита, чтобы откачать локальный эфир в антимагический вакуум: глушит враждебных магов и даёт «Антимагическую ясность» обычным пешкам.</TM_AB_PylonQuarantineDesc>
+  <TM_AB_PylonModeStabilize>Режим: Стабилизация и очистка примесей</TM_AB_PylonModeStabilize>
+  <TM_AB_PylonModeQuarantine>Режим: КАРАНТИН (антимагическая откачка)</TM_AB_PylonModeQuarantine>
+</LanguageData>

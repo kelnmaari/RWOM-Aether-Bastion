@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_SluiceToggleLabel>Sluice open</TM_AB_SluiceToggleLabel>
+  <TM_AB_SluiceToggleDesc>Toggle the Aether sluice valve between Open (82% flow) and Closed (0% hermetically sealed).</TM_AB_SluiceToggleDesc>
+  <TM_AB_SluiceOpen>Aether flow: OPEN (82%)</TM_AB_SluiceOpen>
+  <TM_AB_SluiceClosed>Aether flow: SEALED (0%)</TM_AB_SluiceClosed>
+  <TM_AB_PylonQuarantineLabel>Quarantine mode</TM_AB_PylonQuarantineLabel>
+  <TM_AB_PylonQuarantineDesc>Consumes stored Raw Magicyte to drain local Aether into an anti-magic vacuum that silences hostile mages and grants Antimagic Clarity to ordinary pawns.</TM_AB_PylonQuarantineDesc>
+  <TM_AB_PylonModeStabilize>Mode: Stabilize &amp; scrub impurities</TM_AB_PylonModeStabilize>
+  <TM_AB_PylonModeQuarantine>Mode: QUARANTINE (anti-magic drain)</TM_AB_PylonModeQuarantine>
+</LanguageData>
