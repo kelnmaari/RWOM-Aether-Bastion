@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_SluiceGate.label>以太闸门</TM_AB_SluiceGate.label>
+  <TM_AB_SluiceGate.description>带黄铜活门的可控石质阀门。开启时允许以太与瘴气通过（82%），关闭时气密阻断该格（0%）。</TM_AB_SluiceGate.description>
+  <TM_AB_BarrierPylon.label>屏障塔</TM_AB_BarrierPylon.label>
+  <TM_AB_BarrierPylon.description>平衡半径 5.9 格内的以太密度并清除有害杂质。在隔离模式下消耗原矿魔石，制造反魔力真空区。</TM_AB_BarrierPylon.description>
+  <TM_AB_TrapNecroticMine.label>死灵地雷</TM_AB_TrapNecroticMine.label>
+  <TM_AB_TrapNecroticMine.description>装有死灵瘴气的踏板地雷。可冻伤活体袭击者，并治疗友方蹒跚怪与亡灵。</TM_AB_TrapNecroticMine.description>
+  <TM_AB_TrapWildDischarger.label>狂野以太放电装置</TM_AB_TrapWildDischarger.label>
+  <TM_AB_TrapWildDischarger.description>不稳定的黄铜线圈。以电磁脉冲打击敌人并引发以太过载。</TM_AB_TrapWildDischarger.description>
+  <TM_AB_TrapVacuumCutter.label>真空切断器</TM_AB_TrapVacuumCutter.label>
+  <TM_AB_TrapVacuumCutter.description>坍缩局部以太的反魔力陷阱：沉默敌方法师，并为普通战士提供反魔清明。</TM_AB_TrapVacuumCutter.description>
+</LanguageData>

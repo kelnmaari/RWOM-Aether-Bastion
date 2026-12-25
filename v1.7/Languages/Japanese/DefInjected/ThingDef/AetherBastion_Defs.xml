@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_SluiceGate.label>エーテル水門</TM_AB_SluiceGate.label>
+  <TM_AB_SluiceGate.description>真鍮製の扉を備えた制御式石造バルブ。開放時はエーテルと瘴気を透過し（82%）、閉鎖時はセルを完全に密閉して遮断します（0%）。</TM_AB_SluiceGate.description>
+  <TM_AB_BarrierPylon.label>結界パイロン</TM_AB_BarrierPylon.label>
+  <TM_AB_BarrierPylon.description>半径5.9セル内のエーテル濃度を平準化し、有害な不純物を浄化します。隔離モードでは生マジサイトを消費して反魔法真空を作り出します。</TM_AB_BarrierPylon.description>
+  <TM_AB_TrapNecroticMine.label>死霊瘴気地雷</TM_AB_TrapNecroticMine.label>
+  <TM_AB_TrapNecroticMine.description>死霊瘴気を封入した感圧式地雷。生存する襲撃者を凍えさせ、味方のシャンブラーとアンデッドを治療します。</TM_AB_TrapNecroticMine.description>
+  <TM_AB_TrapWildDischarger.label>野生エーテル放電器</TM_AB_TrapWildDischarger.label>
+  <TM_AB_TrapWildDischarger.description>不安定な真鍮コイルの罠。敵にEMPパルスを浴びせ、エーテル過負荷を引き起こします。</TM_AB_TrapWildDischarger.description>
+  <TM_AB_TrapVacuumCutter.label>真空遮断罠</TM_AB_TrapVacuumCutter.label>
+  <TM_AB_TrapVacuumCutter.description>局所エーテルを崩壊させる反魔法トラップ。敵対魔術師を沈黙させ、通常の戦闘員に対魔の明晰をもたらします。</TM_AB_TrapVacuumCutter.description>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_SluiceGate.label>ефірний шлюз</TM_AB_SluiceGate.label>
+  <TM_AB_SluiceGate.description>Керований кам’яний клапан із латунними стулками. У відкритому стані пропускає ефір і міазми (82%), у закритому герметично перекриває клітинку (0%).</TM_AB_SluiceGate.description>
+  <TM_AB_BarrierPylon.label>бар’єрний пілон</TM_AB_BarrierPylon.label>
+  <TM_AB_BarrierPylon.description>Вирівнює щільність ефіру та очищує шкідливі домішки в радіусі 5.9 клітинок. У режимі карантину витрачає сирий магицит, створюючи антимагічний вакуум.</TM_AB_BarrierPylon.description>
+  <TM_AB_TrapNecroticMine.label>некротична міна</TM_AB_TrapNecroticMine.label>
+  <TM_AB_TrapNecroticMine.description>Натискна міна з некротичними міазмами. Охолоджує живих рейдерів і лікує союзних шамблерів та нежить.</TM_AB_TrapNecroticMine.description>
+  <TM_AB_TrapWildDischarger.label>розрядник дикого ефіру</TM_AB_TrapWildDischarger.label>
+  <TM_AB_TrapWildDischarger.description>Нестабільна латунна котушка. Вражає ворогів ЕМІ-імпульсом і спричиняє перевантаження ефіру.</TM_AB_TrapWildDischarger.description>
+  <TM_AB_TrapVacuumCutter.label>вакуумний відсікач</TM_AB_TrapVacuumCutter.label>
+  <TM_AB_TrapVacuumCutter.description>Антимагічна пастка, що схлопує місцевий ефір: змушує ворожих магів замовкнути й дарує ясність звичайним бійцям.</TM_AB_TrapVacuumCutter.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_SluiceToggleLabel>开启闸门</TM_AB_SluiceToggleLabel>
+  <TM_AB_SluiceToggleDesc>在开启（82% 流量）与关闭（0% 气密隔绝）之间切换以太闸阀。</TM_AB_SluiceToggleDesc>
+  <TM_AB_SluiceOpen>以太流量：开启（82%）</TM_AB_SluiceOpen>
+  <TM_AB_SluiceClosed>以太流量：封闭（0%）</TM_AB_SluiceClosed>
+  <TM_AB_PylonQuarantineLabel>隔离模式</TM_AB_PylonQuarantineLabel>
+  <TM_AB_PylonQuarantineDesc>消耗储存的原矿魔石抽空局部以太，形成反魔力真空区，沉默敌方法师并为普通单位提供反魔清明。</TM_AB_PylonQuarantineDesc>
+  <TM_AB_PylonModeStabilize>模式：稳定并净化杂质</TM_AB_PylonModeStabilize>
+  <TM_AB_PylonModeQuarantine>模式：隔离（反魔抽空）</TM_AB_PylonModeQuarantine>
+</LanguageData>

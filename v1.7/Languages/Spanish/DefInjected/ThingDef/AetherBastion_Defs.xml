@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_SluiceGate.label>esclusa de éter</TM_AB_SluiceGate.label>
+  <TM_AB_SluiceGate.description>Válvula de piedra controlable con compuertas de latón. Abierta deja pasar el éter y el miasma (82%); cerrada sella herméticamente la casilla (0%).</TM_AB_SluiceGate.description>
+  <TM_AB_BarrierPylon.label>pilón barrera</TM_AB_BarrierPylon.label>
+  <TM_AB_BarrierPylon.description>Estabiliza la densidad del éter y depura impurezas dañinas en un radio de 5.9 casillas. En modo cuarentena consume magicita en bruto para crear un vacío antimágico.</TM_AB_BarrierPylon.description>
+  <TM_AB_TrapNecroticMine.label>mina necrótica</TM_AB_TrapNecroticMine.label>
+  <TM_AB_TrapNecroticMine.description>Mina de presión cargada con Miasma necrótico. Enfría a los asaltantes vivos y cura a los tambaleantes y no muertos aliados.</TM_AB_TrapNecroticMine.description>
+  <TM_AB_TrapWildDischarger.label>descargador de éter salvaje</TM_AB_TrapWildDischarger.label>
+  <TM_AB_TrapWildDischarger.description>Bobina de latón inestable. Golpea a los enemigos con un pulso PEM y provoca sobrecarga de éter.</TM_AB_TrapWildDischarger.description>
+  <TM_AB_TrapVacuumCutter.label>cortador de vacío</TM_AB_TrapVacuumCutter.label>
+  <TM_AB_TrapVacuumCutter.description>Trampa antimágica que colapsa el éter local: silencia a los magos hostiles y otorga claridad a los combatientes comunes.</TM_AB_TrapVacuumCutter.description>
+</LanguageData>

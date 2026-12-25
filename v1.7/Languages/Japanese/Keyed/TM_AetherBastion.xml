@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_SluiceToggleLabel>水門を開放</TM_AB_SluiceToggleLabel>
+  <TM_AB_SluiceToggleDesc>エーテル水門弁を「開放（流量82%）」と「閉鎖（0%・完全密閉）」の間で切り替えます。</TM_AB_SluiceToggleDesc>
+  <TM_AB_SluiceOpen>エーテル流量: 開放（82%）</TM_AB_SluiceOpen>
+  <TM_AB_SluiceClosed>エーテル流量: 密閉（0%）</TM_AB_SluiceClosed>
+  <TM_AB_PylonQuarantineLabel>隔離モード</TM_AB_PylonQuarantineLabel>
+  <TM_AB_PylonQuarantineDesc>貯蔵した生マジサイトを消費して周囲のエーテルを排出し、敵対魔術師を沈黙させ通常のポーンに対魔の明晰をもたらす反魔法真空を形成します。</TM_AB_PylonQuarantineDesc>
+  <TM_AB_PylonModeStabilize>モード: 安定化・不純物浄化</TM_AB_PylonModeStabilize>
+  <TM_AB_PylonModeQuarantine>モード: 隔離（反魔法排気）</TM_AB_PylonModeQuarantine>
+</LanguageData>

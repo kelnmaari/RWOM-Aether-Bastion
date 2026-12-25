@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_SluiceGate.label>eter savağı</TM_AB_SluiceGate.label>
+  <TM_AB_SluiceGate.description>Pirinç kanatlı kontrollü taş vana. Açıkken Eter ve miazmayı geçirir (%82), kapalıyken kareyi hava geçirmez şekilde kapatır (%0).</TM_AB_SluiceGate.description>
+  <TM_AB_BarrierPylon.label>bariyer pilonu</TM_AB_BarrierPylon.label>
+  <TM_AB_BarrierPylon.description>5.9 kare yarıçapında Eter yoğunluğunu dengeler ve zararlı safsızlıkları temizler. Karantina modunda ham majisit tüketerek antibüyü vakumu oluşturur.</TM_AB_BarrierPylon.description>
+  <TM_AB_TrapNecroticMine.label>nekrotik mayın</TM_AB_TrapNecroticMine.label>
+  <TM_AB_TrapNecroticMine.description>Nekrotik Miazma yüklü baskı mayını. Canlı akıncıları üşütür, dost şamblerleri ve ölümsüzleri iyileştirir.</TM_AB_TrapNecroticMine.description>
+  <TM_AB_TrapWildDischarger.label>vahşi eter boşaltıcısı</TM_AB_TrapWildDischarger.label>
+  <TM_AB_TrapWildDischarger.description>Kararsız pirinç bobin. Düşmanlara EMP darbesi vurur ve Eter aşırı yüklenmesine yol açar.</TM_AB_TrapWildDischarger.description>
+  <TM_AB_TrapVacuumCutter.label>vakum kesici</TM_AB_TrapVacuumCutter.label>
+  <TM_AB_TrapVacuumCutter.description>Yerel Eteri çökerterek düşman büyücüleri susturan ve sıradan savaşçılara berraklık veren antibüyü tuzağı.</TM_AB_TrapVacuumCutter.description>
+</LanguageData>

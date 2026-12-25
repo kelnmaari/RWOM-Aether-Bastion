@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_SluiceToggleLabel>Шлюз відкрито</TM_AB_SluiceToggleLabel>
+  <TM_AB_SluiceToggleDesc>Перемикає клапан ефірного шлюзу між положеннями «Відкрито» (82% потоку) та «Закрито» (0%, герметично перекрито).</TM_AB_SluiceToggleDesc>
+  <TM_AB_SluiceOpen>Потік ефіру: ВІДКРИТО (82%)</TM_AB_SluiceOpen>
+  <TM_AB_SluiceClosed>Потік ефіру: ПЕРЕКРИТО (0%)</TM_AB_SluiceClosed>
+  <TM_AB_PylonQuarantineLabel>Режим карантину</TM_AB_PylonQuarantineLabel>
+  <TM_AB_PylonQuarantineDesc>Витрачає накопичений сирий магицит, щоб викачати місцевий ефір в антимагічний вакуум, який позбавляє ворожих магів можливості чаклувати й дарує Антимагічну ясність звичайним пішакам.</TM_AB_PylonQuarantineDesc>
+  <TM_AB_PylonModeStabilize>Режим: стабілізація та очищення домішок</TM_AB_PylonModeStabilize>
+  <TM_AB_PylonModeQuarantine>Режим: КАРАНТИН (антимагічне осушення)</TM_AB_PylonModeQuarantine>
+</LanguageData>

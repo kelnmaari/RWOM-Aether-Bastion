@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_SluiceToggleLabel>Comporta aberta</TM_AB_SluiceToggleLabel>
+  <TM_AB_SluiceToggleDesc>Alterna a válvula da comporta de Éter entre Aberta (82% de fluxo) e Fechada (0%, hermeticamente selada).</TM_AB_SluiceToggleDesc>
+  <TM_AB_SluiceOpen>Fluxo de Éter: ABERTO (82%)</TM_AB_SluiceOpen>
+  <TM_AB_SluiceClosed>Fluxo de Éter: SELADO (0%)</TM_AB_SluiceClosed>
+  <TM_AB_PylonQuarantineLabel>Modo de quarentena</TM_AB_PylonQuarantineLabel>
+  <TM_AB_PylonQuarantineDesc>Consome Magicita em Bruto armazenada para drenar o Éter local num vácuo antimágico que silencia magos hostis e concede Clareza Antimágica a peões comuns.</TM_AB_PylonQuarantineDesc>
+  <TM_AB_PylonModeStabilize>Modo: Estabilizar e purificar impurezas</TM_AB_PylonModeStabilize>
+  <TM_AB_PylonModeQuarantine>Modo: QUARENTENA (drenagem antimágica)</TM_AB_PylonModeQuarantine>
+</LanguageData>

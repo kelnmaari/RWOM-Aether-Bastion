@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_SluiceToggleLabel>Esclusa abierta</TM_AB_SluiceToggleLabel>
+  <TM_AB_SluiceToggleDesc>Alterna la válvula de esclusa de éter entre Abierta (82% de flujo) y Cerrada (0% sellada herméticamente).</TM_AB_SluiceToggleDesc>
+  <TM_AB_SluiceOpen>Flujo de éter: ABIERTA (82%)</TM_AB_SluiceOpen>
+  <TM_AB_SluiceClosed>Flujo de éter: SELLADA (0%)</TM_AB_SluiceClosed>
+  <TM_AB_PylonQuarantineLabel>Modo cuarentena</TM_AB_PylonQuarantineLabel>
+  <TM_AB_PylonQuarantineDesc>Consume magicita en bruto almacenada para drenar el éter local en un vacío antimágico que silencia a los magos hostiles y otorga Claridad antimágica a los peones comunes.</TM_AB_PylonQuarantineDesc>
+  <TM_AB_PylonModeStabilize>Modo: Estabilizar y depurar impurezas</TM_AB_PylonModeStabilize>
+  <TM_AB_PylonModeQuarantine>Modo: CUARENTENA (drenaje antimágico)</TM_AB_PylonModeQuarantine>
+</LanguageData>

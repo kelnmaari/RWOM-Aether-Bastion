@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_SluiceToggleLabel>Savak açık</TM_AB_SluiceToggleLabel>
+  <TM_AB_SluiceToggleDesc>Eter savak vanasını Açık (%82 akış) ve Kapalı (%0 hava geçirmez şekilde mühürlü) arasında değiştir.</TM_AB_SluiceToggleDesc>
+  <TM_AB_SluiceOpen>Eter akışı: AÇIK (%82)</TM_AB_SluiceOpen>
+  <TM_AB_SluiceClosed>Eter akışı: MÜHÜRLÜ (%0)</TM_AB_SluiceClosed>
+  <TM_AB_PylonQuarantineLabel>Karantina modu</TM_AB_PylonQuarantineLabel>
+  <TM_AB_PylonQuarantineDesc>Depolanmış ham majisiti tüketerek yerel Eteri boşaltır ve düşman büyücüleri susturup sıradan piyonlara Antibüyü Berraklığı veren bir antibüyü vakumu oluşturur.</TM_AB_PylonQuarantineDesc>
+  <TM_AB_PylonModeStabilize>Mod: Dengele &amp; safsızlıkları temizle</TM_AB_PylonModeStabilize>
+  <TM_AB_PylonModeQuarantine>Mod: KARANTİNA (antibüyü tahliyesi)</TM_AB_PylonModeQuarantine>
+</LanguageData>
