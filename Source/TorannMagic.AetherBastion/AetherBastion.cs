@@ -171,6 +171,18 @@ namespace TorannMagic.AetherBastion
                 {
                     if (muteHd != null && TM_Calc.IsMagicUser(p))
                         HealthUtility.AdjustSeverity(p, muteHd, 0.25f);
+
+                    // Hard counter: Quarantine pylon disrupts hostile units standing in unstable Wild Surge currents.
+                    if (solver.InBounds(p.Position.x, p.Position.z))
+                    {
+                        float wildStr = solver.SampleIndex(solver.CellToIndex(p.Position.x, p.Position.z)).Impurity1;
+                        if (wildStr >= 0.15f)
+                        {
+                            p.stances?.stunner?.StunFor(40, this);
+                            if (muteHd != null)
+                                HealthUtility.AdjustSeverity(p, muteHd, 0.15f);
+                        }
+                    }
                 }
                 else if (clarityHd != null && AetherTacticalCombatUtility.IsNonGiftedPawn(p))
                 {
