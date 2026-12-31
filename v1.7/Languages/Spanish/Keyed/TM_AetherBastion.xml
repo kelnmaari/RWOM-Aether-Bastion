@@ -8,4 +8,5 @@
   <TM_AB_PylonQuarantineDesc>Consume magicita en bruto almacenada para drenar el éter local en un vacío antimágico que silencia a los magos hostiles y otorga Claridad antimágica a los peones comunes.</TM_AB_PylonQuarantineDesc>
   <TM_AB_PylonModeStabilize>Modo: Estabilizar y depurar impurezas</TM_AB_PylonModeStabilize>
   <TM_AB_PylonModeQuarantine>Modo: CUARENTENA (drenaje antimágico)</TM_AB_PylonModeQuarantine>
+  <TM_AB_PylonIntercepted>El pilón de barrera interceptó un pulso de Silencio de Éter y limpió la Bruma del Vacío.</TM_AB_PylonIntercepted>
 </LanguageData>

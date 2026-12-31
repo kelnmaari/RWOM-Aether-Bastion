@@ -8,4 +8,5 @@
   <TM_AB_PylonQuarantineDesc>貯蔵した生マジサイトを消費して周囲のエーテルを排出し、敵対魔術師を沈黙させ通常のポーンに対魔の明晰をもたらす反魔法真空を形成します。</TM_AB_PylonQuarantineDesc>
   <TM_AB_PylonModeStabilize>モード: 安定化・不純物浄化</TM_AB_PylonModeStabilize>
   <TM_AB_PylonModeQuarantine>モード: 隔離（反魔法排気）</TM_AB_PylonModeQuarantine>
+  <TM_AB_PylonIntercepted>バリアパイロンがエーテルの沈黙パルスを迎撃し、虚空の霞を浄化した。</TM_AB_PylonIntercepted>
 </LanguageData>

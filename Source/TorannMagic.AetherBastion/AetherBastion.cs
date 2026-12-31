@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using RimWorld;
 using TorannMagic.AetherFlow;
+using TorannMagic.Core;
 using UnityEngine;
 using Verse;
 
@@ -10,9 +11,19 @@ namespace TorannMagic.AetherBastion
     [StaticConstructorOnStartup]
     public static class AetherBastionStartup
     {
+        private static bool subscribed;
+
         static AetherBastionStartup()
         {
             MapComponent_AetherFlow.RegisterExternalEmbrasureOpenProvider(QuerySluiceOpen);
+            EnsureSubscribed();
+        }
+
+        public static void EnsureSubscribed()
+        {
+            if (subscribed) return;
+            subscribed = true;
+            RWoMEvents.AetherSilenceDetonated += OnSilenceDetonated;
         }
 
         private static bool? QuerySluiceOpen(Building b)
@@ -20,6 +31,22 @@ namespace TorannMagic.AetherBastion
             if (b is Building_AetherSluiceGate gate)
                 return gate.IsOpen;
             return null;
+        }
+
+        private static void OnSilenceDetonated(AetherSilenceDetonatedEvent ev)
+        {
+            if (ev.Map == null) return;
+            ThingDef pylonDef = DefDatabase<ThingDef>.GetNamedSilentFail("TM_AB_BarrierPylon");
+            if (pylonDef == null) return;
+            var pylons = ev.Map.listerThings.ThingsOfDef(pylonDef);
+            for (int i = 0; i < pylons.Count; i++)
+            {
+                if (pylons[i] is Building_AetherBarrierPylon pylon && pylon.Spawned && !pylon.QuarantineMode)
+                {
+                    if (pylon.Position.DistanceToSquared(ev.Center) <= 100) // within 10 cells
+                        pylon.TryInterceptSilence(ev.Map);
+                }
+            }
         }
     }
 
@@ -77,10 +104,43 @@ namespace TorannMagic.AetherBastion
     {
         public const float Radius = 5.9f;
         private const int PulseTicks = 250; // ~4.1s
+        private const int InterceptCooldownTicks = 120;
         private bool quarantineMode;
+        private int lastInterceptTick = -1000;
         private CompRefuelable refuelable;
 
         public bool QuarantineMode => quarantineMode;
+
+        public bool TryInterceptSilence(Map map)
+        {
+            if (quarantineMode || map == null) return false;
+            int now = Find.TickManager?.TicksGame ?? 0;
+            if (now - lastInterceptTick < InterceptCooldownTicks) return false;
+            lastInterceptTick = now;
+
+            var solver = MapComponent_AetherFlow.For(map)?.Solver;
+            if (solver != null)
+            {
+                const float r = 3.5f;
+                const float rSq = r * r;
+                int rInt = Mathf.CeilToInt(r);
+                for (int dx = -rInt; dx <= rInt; dx++)
+                for (int dz = -rInt; dz <= rInt; dz++)
+                {
+                    if (dx * dx + dz * dz > rSq) continue;
+                    IntVec3 c = new IntVec3(Position.x + dx, 0, Position.z + dz);
+                    if (!c.InBounds(map) || !solver.InBounds(c.x, c.z)) continue;
+                    int idx = solver.CellToIndex(c.x, c.z);
+                    solver.ConsumeImpurityImmediate(idx, TMAetherImpurityRegistry.SlotVoidHaze, 0.18f);
+                }
+            }
+            if (Spawned)
+            {
+                FleckMaker.ThrowDustPuffThick(Position.ToVector3Shifted(), map, 2.2f, new Color(0.35f, 0.72f, 1.0f, 0.75f));
+                Messages.Message("TM_AB_PylonIntercepted".Translate(), this, MessageTypeDefOf.NeutralEvent, false);
+            }
+            return true;
+        }
 
         public override void SpawnSetup(Map map, bool respawningAfterLoad)
         {
@@ -236,7 +296,21 @@ namespace TorannMagic.AetherBastion
             if (map == null || !pos.InBounds(map)) return;
             var flow = MapComponent_AetherFlow.For(map);
             var solver = flow?.Solver;
-            float rad = Props.radius;
+            float elemFire = 0f, elemFrost = 0f, elemLightning = 0f, elemGale = 0f;
+            if (solver != null && solver.InBounds(pos.x, pos.z))
+            {
+                LocalAetherCellSample centerSample = solver.SampleIndex(solver.CellToIndex(pos.x, pos.z));
+                int sFire = TMAetherImpurityRegistry.GetSlotIndex("TM_EA_Impurity_Fire");
+                int sFrost = TMAetherImpurityRegistry.GetSlotIndex("TM_EA_Impurity_Frost");
+                int sLightning = TMAetherImpurityRegistry.GetSlotIndex("TM_EA_Impurity_Lightning");
+                int sGale = TMAetherImpurityRegistry.GetSlotIndex("TM_EA_Impurity_Gale");
+                if (sFire >= 0) elemFire = centerSample.GetImpurity(sFire);
+                if (sFrost >= 0) elemFrost = centerSample.GetImpurity(sFrost);
+                if (sLightning >= 0) elemLightning = centerSample.GetImpurity(sLightning);
+                if (sGale >= 0) elemGale = centerSample.GetImpurity(sGale);
+            }
+
+            float rad = Props.radius + (Props.kind == BastionTrapKind.NecroticMine && elemGale >= 0.15f ? 1.0f : 0f);
             float radSq = rad * rad;
             int rInt = Mathf.CeilToInt(rad);
 
@@ -297,7 +371,12 @@ namespace TorannMagic.AetherBastion
                     case BastionTrapKind.WildDischarger:
                         if (p.HostileTo(parent))
                         {
-                            p.TakeDamage(new DamageInfo(DamageDefOf.EMP, 12f, 0.5f, -1f, parent));
+                            float empDmg = elemLightning >= 0.15f ? 20f : 12f;
+                            p.TakeDamage(new DamageInfo(DamageDefOf.EMP, empDmg, 0.5f, -1f, parent));
+                            if (elemLightning >= 0.15f)
+                                p.stances?.stunner?.StunFor(30, parent);
+                            if (elemFire >= 0.15f)
+                                p.TakeDamage(new DamageInfo(DamageDefOf.Burn, 6f, 0.2f, -1f, parent));
                             if (overloadHd != null) HealthUtility.AdjustSeverity(p, overloadHd, 0.40f);
                         }
                         break;
@@ -305,6 +384,8 @@ namespace TorannMagic.AetherBastion
                         if (p.HostileTo(parent))
                         {
                             if (muteHd != null) HealthUtility.AdjustSeverity(p, muteHd, 0.55f);
+                            if (elemFrost >= 0.15f)
+                                p.stances?.stunner?.StunFor(25, parent);
                         }
                         else if (clarityHd != null && AetherTacticalCombatUtility.IsNonGiftedPawn(p))
                         {

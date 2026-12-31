@@ -8,4 +8,5 @@
   <TM_AB_PylonQuarantineDesc>Тратит запас сырого магицита, чтобы откачать локальный эфир в антимагический вакуум: глушит враждебных магов и даёт «Антимагическую ясность» обычным пешкам.</TM_AB_PylonQuarantineDesc>
   <TM_AB_PylonModeStabilize>Режим: Стабилизация и очистка примесей</TM_AB_PylonModeStabilize>
   <TM_AB_PylonModeQuarantine>Режим: КАРАНТИН (антимагическая откачка)</TM_AB_PylonModeQuarantine>
+  <TM_AB_PylonIntercepted>Барьерный пилон перехватил импульс Безмолвия Эфира и очистил Дымку Пустоты.</TM_AB_PylonIntercepted>
 </LanguageData>

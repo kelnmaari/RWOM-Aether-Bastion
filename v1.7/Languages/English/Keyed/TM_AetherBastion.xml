@@ -8,4 +8,5 @@
   <TM_AB_PylonQuarantineDesc>Consumes stored Raw Magicyte to drain local Aether into an anti-magic vacuum that silences hostile mages and grants Antimagic Clarity to ordinary pawns.</TM_AB_PylonQuarantineDesc>
   <TM_AB_PylonModeStabilize>Mode: Stabilize &amp; scrub impurities</TM_AB_PylonModeStabilize>
   <TM_AB_PylonModeQuarantine>Mode: QUARANTINE (anti-magic drain)</TM_AB_PylonModeQuarantine>
+  <TM_AB_PylonIntercepted>Barrier Pylon intercepted an Aether Silence pulse and scrubbed Void Haze.</TM_AB_PylonIntercepted>
 </LanguageData>
